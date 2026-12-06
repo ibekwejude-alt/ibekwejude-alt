@@ -52,6 +52,7 @@ As much as I love the technical thrill of threat detection and SOC analysis, I k
 | :--- | :--- | :--- | :--- |
 | **Scheduled Alert: Rogue Account Creation** | `T1136.001` (Persistence) | Configured an hourly scheduled Splunk alert (`EventCode=4720`) monitoring `subject_user` authorization and escalating to Triggered Alerts for immediate SOC triage. | [View Alert Lab →](https://github.com/ibekwejude-alt/SIEM-Detection-Labs/tree/main/01-Rogue-Account-Creation-Alert) |
 | **SOC Dashboard: Windows Activity & Firewall Monitoring** | `T1562.004` (Defense Evasion) | Built a multi-panel Splunk dashboard tracking failed/successful logons (`LogonType`, `EventCode=4624/4625`) and critical Windows Firewall exception additions (`EventCode=4946`). | [View Dashboard Lab →](https://github.com/ibekwejude-alt/SIEM-Detection-Labs/tree/main/02-Windows-Activity-Firewall-Dashboard) |
+| **Web Server & AWS VPC Security Monitoring** | `T1595.001` • `T1595.002` • `T1046` (Reconnaissance / Discovery) | Built a tabbed Splunk Dashboard Studio SIEM correlating `access_combined` web logs with `aws:cloudwatchlogs:vpcflow` telemetry, surfacing `4xx`/`5xx` error trends, blocked ports, and external host/port sweep aggregation with a Tier-1 triage playbook. | [View Dashboard Lab →](splunk-siem-dashboard/README.md) |
 
 ### 2. Threat Investigations & Incident Response
 
